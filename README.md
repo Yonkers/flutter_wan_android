@@ -1,3 +1,5 @@
+
+
 # flutter_wan_android
 
 [wanandroid](http://www.wanandroid.com) app use flutter
@@ -10,7 +12,7 @@
 
 Flutter 是 google 的一个跨平台移动开发框架，目前支持`IOS`, `Android`
 
-install: `flutter packages get`
+install: `flutter pub get`
 
 For help getting started with Flutter, view our online
 [documentation](http://flutter.io/).
